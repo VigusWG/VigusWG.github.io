@@ -55,8 +55,8 @@ button:hover{
   text-align: center;
   font-size: large;
   width: 12%;
-  height: 12%;
+  height: 8%;
   min-width: 100px;
-  bottom: calc(0% + 100px);
+  bottom: calc(0% + 65px);
   position: fixed;
 }
